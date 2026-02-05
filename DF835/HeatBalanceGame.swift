@@ -183,7 +183,7 @@ struct HeatBalanceGame: View {
         let threshold = warningThreshold
         
         gameTimer?.invalidate()
-        gameTimer = Timer.scheduledTimer(withTimeInterval: 0.016, repeats: true) { [self] timer in
+        gameTimer = Timer.scheduledTimer(withTimeInterval: 0.016, repeats: true) { timer in
             guard isPlaying else {
                 timer.invalidate()
                 return

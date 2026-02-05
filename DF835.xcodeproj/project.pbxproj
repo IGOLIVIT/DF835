@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		783B9D732F2B996A0068C5AA /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 783B9D722F2B996A0068C5AA /* Launch Screen.storyboard */; };
-		783B9D752F2B998A0068C5AA /* Launch Screen 2.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 783B9D742F2B998A0068C5AA /* Launch Screen 2.storyboard */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -30,7 +29,6 @@
 
 /* Begin PBXFileReference section */
 		783B9D722F2B996A0068C5AA /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
-		783B9D742F2B998A0068C5AA /* Launch Screen 2.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen 2.storyboard"; sourceTree = "<group>"; };
 		788707002F22E29000EA20B4 /* DF835.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DF835.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7887070D2F22E29200EA20B4 /* DF835Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DF835Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		788707172F22E29200EA20B4 /* DF835UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DF835UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -83,7 +81,6 @@
 			isa = PBXGroup;
 			children = (
 				783B9D722F2B996A0068C5AA /* Launch Screen.storyboard */,
-				783B9D742F2B998A0068C5AA /* Launch Screen 2.storyboard */,
 				788707022F22E29000EA20B4 /* DF835 */,
 				788707102F22E29200EA20B4 /* DF835Tests */,
 				7887071A2F22E29200EA20B4 /* DF835UITests */,
@@ -222,7 +219,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				783B9D732F2B996A0068C5AA /* Launch Screen.storyboard in Resources */,
-				783B9D752F2B998A0068C5AA /* Launch Screen 2.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -428,10 +424,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -466,10 +459,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -487,9 +477,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835Tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DF835.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DF835";
@@ -508,9 +496,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835Tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DF835.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DF835";
@@ -527,9 +513,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835UITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = DF835;
@@ -546,9 +530,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835UITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = DF835;

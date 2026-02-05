@@ -5,13 +5,14 @@
 //  Created by IGOR on 23/01/2026.
 //
 
-import Testing
+import XCTest
 @testable import DF835
 
-struct DF835Tests {
+final class DF835Tests: XCTestCase {
 
-    @Test func example() async throws {
-        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+    func testExample() throws {
+        // Write your test here and use APIs like XCTAssert to check expected conditions.
+        XCTAssertTrue(true)
     }
 
 }

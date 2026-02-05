@@ -191,7 +191,7 @@ struct StepControlGame: View {
         let increment = CGFloat(speed) * 0.016
         let totalSegs = totalSegments
         
-        gameTimer = Timer.scheduledTimer(withTimeInterval: 0.016, repeats: true) { [self] timer in
+        gameTimer = Timer.scheduledTimer(withTimeInterval: 0.016, repeats: true) { timer in
             guard isPlaying else {
                 timer.invalidate()
                 return
