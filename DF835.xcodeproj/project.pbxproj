@@ -3,11 +3,25 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		783B9D732F2B996A0068C5AA /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 783B9D722F2B996A0068C5AA /* Launch Screen.storyboard */; };
+		788707032F22E29000EA20B4 /* DF835App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788707042F22E29000EA20B4 /* DF835App.swift */; };
+		788707052F22E29000EA20B4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788707062F22E29000EA20B4 /* ContentView.swift */; };
+		788707072F22E29000EA20B4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 788707082F22E29000EA20B4 /* Assets.xcassets */; };
+		78870A012F22E29000EA20B4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A022F22E29000EA20B4 /* Theme.swift */; };
+		78870A032F22E29000EA20B4 /* GameDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A042F22E29000EA20B4 /* GameDataManager.swift */; };
+		78870A052F22E29000EA20B4 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A062F22E29000EA20B4 /* OnboardingView.swift */; };
+		78870A072F22E29000EA20B4 /* StepControlGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A082F22E29000EA20B4 /* StepControlGame.swift */; };
+		78870A092F22E29000EA20B4 /* HeatBalanceGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A0A2F22E29000EA20B4 /* HeatBalanceGame.swift */; };
+		78870A0B2F22E29000EA20B4 /* LevelCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A0C2F22E29000EA20B4 /* LevelCompleteView.swift */; };
+		78870A0D2F22E29000EA20B4 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A0E2F22E29000EA20B4 /* StatisticsView.swift */; };
+		78870A0F2F22E29000EA20B4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78870A102F22E29000EA20B4 /* SettingsView.swift */; };
+		788707112F22E29200EA20B4 /* DF835Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788707122F22E29200EA20B4 /* DF835Tests.swift */; };
+		7887071B2F22E29200EA20B4 /* DF835UITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7887071C2F22E29200EA20B4 /* DF835UITests.swift */; };
+		7887071D2F22E29200EA20B4 /* DF835UITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7887071E2F22E29200EA20B4 /* DF835UITestsLaunchTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -30,27 +44,23 @@
 /* Begin PBXFileReference section */
 		783B9D722F2B996A0068C5AA /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		788707002F22E29000EA20B4 /* DF835.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DF835.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		788707042F22E29000EA20B4 /* DF835App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DF835App.swift; sourceTree = "<group>"; };
+		788707062F22E29000EA20B4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		788707082F22E29000EA20B4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		78870A022F22E29000EA20B4 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		78870A042F22E29000EA20B4 /* GameDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDataManager.swift; sourceTree = "<group>"; };
+		78870A062F22E29000EA20B4 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		78870A082F22E29000EA20B4 /* StepControlGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepControlGame.swift; sourceTree = "<group>"; };
+		78870A0A2F22E29000EA20B4 /* HeatBalanceGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatBalanceGame.swift; sourceTree = "<group>"; };
+		78870A0C2F22E29000EA20B4 /* LevelCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelCompleteView.swift; sourceTree = "<group>"; };
+		78870A0E2F22E29000EA20B4 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		78870A102F22E29000EA20B4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		7887070D2F22E29200EA20B4 /* DF835Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DF835Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		788707122F22E29200EA20B4 /* DF835Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DF835Tests.swift; sourceTree = "<group>"; };
 		788707172F22E29200EA20B4 /* DF835UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DF835UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7887071C2F22E29200EA20B4 /* DF835UITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DF835UITests.swift; sourceTree = "<group>"; };
+		7887071E2F22E29200EA20B4 /* DF835UITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DF835UITestsLaunchTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		788707022F22E29000EA20B4 /* DF835 */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DF835;
-			sourceTree = "<group>";
-		};
-		788707102F22E29200EA20B4 /* DF835Tests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DF835Tests;
-			sourceTree = "<group>";
-		};
-		7887071A2F22E29200EA20B4 /* DF835UITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DF835UITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		788706FD2F22E29000EA20B4 /* Frameworks */ = {
@@ -98,6 +108,41 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		788707022F22E29000EA20B4 /* DF835 */ = {
+			isa = PBXGroup;
+			children = (
+				788707042F22E29000EA20B4 /* DF835App.swift */,
+				788707062F22E29000EA20B4 /* ContentView.swift */,
+				78870A022F22E29000EA20B4 /* Theme.swift */,
+				78870A042F22E29000EA20B4 /* GameDataManager.swift */,
+				78870A062F22E29000EA20B4 /* OnboardingView.swift */,
+				78870A082F22E29000EA20B4 /* StepControlGame.swift */,
+				78870A0A2F22E29000EA20B4 /* HeatBalanceGame.swift */,
+				78870A0C2F22E29000EA20B4 /* LevelCompleteView.swift */,
+				78870A0E2F22E29000EA20B4 /* StatisticsView.swift */,
+				78870A102F22E29000EA20B4 /* SettingsView.swift */,
+				788707082F22E29000EA20B4 /* Assets.xcassets */,
+			);
+			path = DF835;
+			sourceTree = "<group>";
+		};
+		788707102F22E29200EA20B4 /* DF835Tests */ = {
+			isa = PBXGroup;
+			children = (
+				788707122F22E29200EA20B4 /* DF835Tests.swift */,
+			);
+			path = DF835Tests;
+			sourceTree = "<group>";
+		};
+		7887071A2F22E29200EA20B4 /* DF835UITests */ = {
+			isa = PBXGroup;
+			children = (
+				7887071C2F22E29200EA20B4 /* DF835UITests.swift */,
+				7887071E2F22E29200EA20B4 /* DF835UITestsLaunchTests.swift */,
+			);
+			path = DF835UITests;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -113,12 +158,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				788707022F22E29000EA20B4 /* DF835 */,
-			);
 			name = DF835;
-			packageProductDependencies = (
-			);
 			productName = DF835;
 			productReference = 788707002F22E29000EA20B4 /* DF835.app */;
 			productType = "com.apple.product-type.application";
@@ -136,12 +176,7 @@
 			dependencies = (
 				7887070F2F22E29200EA20B4 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				788707102F22E29200EA20B4 /* DF835Tests */,
-			);
 			name = DF835Tests;
-			packageProductDependencies = (
-			);
 			productName = DF835Tests;
 			productReference = 7887070D2F22E29200EA20B4 /* DF835Tests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -159,12 +194,7 @@
 			dependencies = (
 				788707192F22E29200EA20B4 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				7887071A2F22E29200EA20B4 /* DF835UITests */,
-			);
 			name = DF835UITests;
-			packageProductDependencies = (
-			);
 			productName = DF835UITests;
 			productReference = 788707172F22E29200EA20B4 /* DF835UITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -176,23 +206,24 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2620;
-				LastUpgradeCheck = 2620;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					788706FF2F22E29000EA20B4 = {
-						CreatedOnToolsVersion = 26.2;
+						CreatedOnToolsVersion = 15.0;
 					};
 					7887070C2F22E29200EA20B4 = {
-						CreatedOnToolsVersion = 26.2;
+						CreatedOnToolsVersion = 15.0;
 						TestTargetID = 788706FF2F22E29000EA20B4;
 					};
 					788707162F22E29200EA20B4 = {
-						CreatedOnToolsVersion = 26.2;
+						CreatedOnToolsVersion = 15.0;
 						TestTargetID = 788706FF2F22E29000EA20B4;
 					};
 				};
 			};
 			buildConfigurationList = 788706FB2F22E29000EA20B4 /* Build configuration list for PBXProject "DF835" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,8 +231,6 @@
 				Base,
 			);
 			mainGroup = 788706F72F22E29000EA20B4;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 788707012F22E29000EA20B4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -219,6 +248,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				783B9D732F2B996A0068C5AA /* Launch Screen.storyboard in Resources */,
+				788707072F22E29000EA20B4 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +273,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				788707032F22E29000EA20B4 /* DF835App.swift in Sources */,
+				788707052F22E29000EA20B4 /* ContentView.swift in Sources */,
+				78870A012F22E29000EA20B4 /* Theme.swift in Sources */,
+				78870A032F22E29000EA20B4 /* GameDataManager.swift in Sources */,
+				78870A052F22E29000EA20B4 /* OnboardingView.swift in Sources */,
+				78870A072F22E29000EA20B4 /* StepControlGame.swift in Sources */,
+				78870A092F22E29000EA20B4 /* HeatBalanceGame.swift in Sources */,
+				78870A0B2F22E29000EA20B4 /* LevelCompleteView.swift in Sources */,
+				78870A0D2F22E29000EA20B4 /* StatisticsView.swift in Sources */,
+				78870A0F2F22E29000EA20B4 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +290,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				788707112F22E29200EA20B4 /* DF835Tests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -257,6 +298,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7887071B2F22E29200EA20B4 /* DF835UITests.swift in Sources */,
+				7887071D2F22E29200EA20B4 /* DF835UITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -280,7 +323,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -313,7 +355,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -329,7 +370,6 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -343,7 +383,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -376,7 +415,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -386,7 +424,6 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -402,12 +439,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "ChimoTempo Rush";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -419,11 +456,9 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -437,12 +472,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "ChimoTempo Rush";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -454,11 +489,9 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -468,15 +501,16 @@
 		788707252F22E29200EA20B4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835Tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -487,15 +521,16 @@
 		788707262F22E29200EA20B4 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835Tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -506,13 +541,14 @@
 		788707282F22E29200EA20B4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835UITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -523,13 +559,14 @@
 		788707292F22E29200EA20B4 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = IOI.DF835UITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";

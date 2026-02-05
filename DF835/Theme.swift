@@ -6,8 +6,13 @@
 import SwiftUI
 
 // MARK: - App Colors
-// Note: deepCharcoal, emberOrange, softGold are auto-generated from Assets
 extension Color {
+    // Primary colors from Assets
+    static let deepCharcoal = Color("DeepCharcoal")
+    static let emberOrange = Color("EmberOrange")
+    static let softGold = Color("SoftGold")
+    
+    // Text colors
     static let textPrimary = Color.white.opacity(0.95)
     static let textSecondary = Color.white.opacity(0.7)
     static let cardBackground = Color.white.opacity(0.08)
