@@ -43,13 +43,13 @@ struct OnboardingView: View {
                 .padding(.bottom, 30)
                 
                 // Continue button
-                Button(action: {
+                Button {
                     if currentPage < 2 {
                         currentPage += 1
                     } else {
                         gameData.hasSeenOnboarding = true
                     }
-                }) {
+                } label: {
                     Text(currentPage < 2 ? "Continue" : "Begin")
                 }
                 .buttonStyle(EmberButtonStyle())

@@ -125,7 +125,9 @@ struct StepControlGame: View {
                 Spacer()
                 
                 // Tap button
-                Button(action: handleTap) {
+                Button {
+                    handleTap()
+                } label: {
                     ZStack {
                         Circle()
                             .fill(
@@ -383,7 +385,9 @@ struct GameHeader: View {
     
     var body: some View {
         HStack {
-            Button(action: onBack) {
+            Button {
+                onBack()
+            } label: {
                 Image(systemName: "xmark")
                     .font(.system(size: 18, weight: .semibold))
                     .foregroundColor(.textPrimary)

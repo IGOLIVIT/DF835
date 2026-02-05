@@ -131,7 +131,9 @@ struct HeatBalanceGame: View {
                 
                 // Action button
                 if isPlaying {
-                    Button(action: stopFilling) {
+                    Button {
+                        stopFilling()
+                    } label: {
                         ZStack {
                             RoundedRectangle(cornerRadius: 20)
                                 .fill(

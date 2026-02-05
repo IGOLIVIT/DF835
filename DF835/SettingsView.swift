@@ -18,7 +18,9 @@ struct SettingsView: View {
             VStack(spacing: 0) {
                 // Header
                 HStack {
-                    Button(action: { dismiss() }) {
+                    Button {
+                        dismiss()
+                    } label: {
                         Image(systemName: "xmark")
                             .font(.system(size: 18, weight: .semibold))
                             .foregroundColor(.textPrimary)
@@ -72,9 +74,9 @@ struct SettingsView: View {
                         .cardStyle()
                         
                         // Reset button
-                        Button(action: {
+                        Button {
                             showResetConfirmation = true
-                        }) {
+                        } label: {
                             HStack {
                                 Image(systemName: "arrow.counterclockwise")
                                     .font(.system(size: 18))
